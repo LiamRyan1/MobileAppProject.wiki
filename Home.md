@@ -8,8 +8,7 @@ This project is developed on Ionic 7
 my app is based around assisting in Organizing various tasks.
 The home page consists of a dashboard displaying The top three tasks with the highest priority along with 4 other buttons linking to there designated pages i.e add tasks, active tasks, event list, and settings page.
 
-![image](https://github.com/LiamRyan1/MobileAppProject/assets/128687090/1b3ba38b-1ad9-4651-b7ad-d3425724ee13)
-![image](https://github.com/LiamRyan1/MobileAppProject/assets/128687090/ea416a53-f75b-47dc-9f90-b10fc326356e)
+![image](https://github.com/LiamRyan1/MobileAppProject/assets/128687090/1b3ba38b-1ad9-4651-b7ad-d3425724ee13) ![image](https://github.com/LiamRyan1/MobileAppProject/assets/128687090/ea416a53-f75b-47dc-9f90-b10fc326356e)
 
 The add tasks page consists of several stacked input boxes(task title, priority, category, date of completion, detailed description) ,an add task button, and an area displaying the most recently added task to the tasks array.
 each input box must be filled in order to successfully add a task
