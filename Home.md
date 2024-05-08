@@ -1,8 +1,7 @@
 Welcome to my Mobile App Project wiki!
 
 
-![image](https://github.com/LiamRyan1/MobileAppProject/assets/128687090/20a88d51-ebc4-446c-a68b-4acb829de665)
-
+![image](https://github.com/LiamRyan1/MobileAppProject/assets/128687090/fe956bb5-c4de-4f49-bb58-1083a6ed9698)
 
 This project is developed on Ionic 7  
 my app is based around assisting in Organizing various tasks.
